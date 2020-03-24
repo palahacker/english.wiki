@@ -7,3 +7,5 @@ Four Burglars have escaped from custody only hours after **(1) _being_** sentenc
 # Theory
 ## Introduction to PASSIVE
 [![Introduction to PASSIVE](https://img.youtube.com/vi/QTQb42w7oig/0.jpg)](https://www.youtube.com/watch?v=QTQb42w7oig "Introduction to PASSIVE")
+## Introduction to PASSIVE II
+[![Introduction to PASSIVE II](https://img.youtube.com/vi/TYPdBpkMl4I/0.jpg)](https://www.youtube.com/watch?v=TYPdBpkMl4I "Introduction to PASSIVE")
