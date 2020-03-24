@@ -6,6 +6,4 @@ Four Burglars have escaped from custody only hours after **(1) _being_** sentenc
 
 # Theory
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/QTQb42w7oig/0.jpg)](http://www.youtube.com/watch?v=QTQb42w7oig"Easy Introduction to PASSIVE")
-
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+[![Introduction to PASSIVE](https://img.youtube.com/vi/QTQb42w7oig/0.jpg)](https://www.youtube.com/watch?v=QTQb42w7oig "Introduction to PASSIVE")
