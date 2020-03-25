@@ -34,6 +34,6 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 7. As he **was sacked** _(sack)_ from the previous job, he found it hard to get together.
 8. In the past, it **was thought** _(think)_ that the population of the world would always increase but now it **is agreed** _([agree](https://www.wordreference.com/es/translation.asp?tranword=agree))_ that this may not be sure.
 9. The judges still have to decide which design **will be awarded** _(award)_ the top prize.
-10. This parcel appears **to be opened** _(open)_ before it **was delivered ** _(deliver).
+10. This parcel appears **to be opened** _(open)_ before it **was delivered** _(deliver).
 
 
