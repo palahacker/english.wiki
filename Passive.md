@@ -34,6 +34,26 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 7. As he **was sacked** _(sack)_ from the previous job, he found it hard to get together.
 8. In the past, it **was thought** _(think)_ that the population of the world would always increase but now it **is agreed** _([agree](https://www.wordreference.com/es/translation.asp?tranword=agree))_ that this may not be sure.
 9. The judges still have to decide which design **will be awarded** _(award)_ the top prize.
-10. This parcel appears **to be opened** _(open)_ before it **was delivered** _(deliver).
+10. This parcel appears **to be opened** _(open)_ before it **was delivered** _(deliver)_.
+
+## 3 Match the two halves of the conversations and fill the gaps...
+
+1. I thought those chairs were broken
+2. Your bike's got a flat tire!
+3. This carpet's filthy.
+4. What's happened to your hair?
+5. I don't like this room. It's too dark.
+6. These trousers are much too loose.
+7. What a beautiful garden!
+8. Why is your car at the garage?
+
+A. I ** ** _(have/colour)__ .
+B. Yes, you need to ** ** _(have/take in)_ .
+C. I can ** ** _(get/fix)_ at the cycle shop.
+D. Yes, we should ** ** _(have/redecorate)_ .
+E. I've ** ** _(have/mend)_ .
+F. We ** ** _(have/check)_ before we go away.
+G. We must ** ** _(get/clean)_ .
+H. Thanks! We ** ** _(have/design)_ by an expert.
 
 
