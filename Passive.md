@@ -47,13 +47,13 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 7. What a beautiful garden!
 8. Why is your car at the garage?
 
-A. I ** ** _(have/colour)__ .
-B. Yes, you need to ** ** _(have/take in)_ .
-C. I can ** ** _(get/fix)_ at the cycle shop.
-D. Yes, we should ** ** _(have/redecorate)_ .
-E. I've ** ** _(have/mend)_ .
-F. We ** ** _(have/check)_ before we go away.
-G. We must ** ** _(get/clean)_ .
-H. Thanks! We ** ** _(have/design)_ by an expert.
+* A. I ** ** _(have/colour)__ .
+* B. Yes, you need to ** ** _(have/take in)_ .
+* C. I can ** ** _(get/fix)_ at the cycle shop.
+* D. Yes, we should ** ** _(have/redecorate)_ .
+* E. I've ** ** _(have/mend)_ .
+* F. We ** ** _(have/check)_ before we go away.
+* G. We must ** ** _(get/clean)_ .
+* H. Thanks! We ** ** _(have/design)_ by an expert.
 
 
