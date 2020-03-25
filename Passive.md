@@ -38,22 +38,22 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 
 ## 3 Match the two halves of the conversations and fill the gaps...
 
-1. I thought those chairs were broken
-2. Your bike's got a flat tire!  => **B**
-3. This carpet's filthy.
+1. I thought those chairs were broken => **E**
+2. Your bike's got a flat tire!  => **C**
+3. This carpet's filthy. => **G**
 4. What's happened to your hair? => **A**
-5. I don't like this room. It's too dark.
-6. These trousers are much too loose.
-7. What a beautiful garden!
-8. Why is your car at the garage?
+5. I don't like this room. It's too dark. => **D**
+6. These trousers are much too loose. => **B**
+7. What a beautiful garden! => **H**
+8. Why is your car at the garage? => **G**
 
 * A. I **have been colored** _(have/colour)_ .
-* B. Yes, you need to ** ** _(have/take in)_ .
+* B. Yes, you need to **have it taken it** _(have/take in)_ .
 * C. I can **be fixed** _(get/fix)_ at the cycle shop.
-* D. Yes, we should ** ** _(have/redecorate)_ .
-* E. I've ** ** _(have/mend)_ .
-* F. We ** ** _(have/check)_ before we go away.
-* G. We must ** ** _(get/clean)_ .
-* H. Thanks! We ** ** _(have/design)_ by an expert.
+* D. Yes, we should **have it redecorated** _(have/redecorate)_ .
+* E. I've **had them mended** _(have/[mend](https://www.wordreference.com/es/translation.asp?tranword=mend))_ .
+* F. We **had it checked** _(have/check)_ before we go away.
+* G. We must **get it cleaned** _(get/clean)_ .
+* H. Thanks! We **had it designed** _(have/design)_ by an expert.
 
 
