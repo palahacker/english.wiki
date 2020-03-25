@@ -26,6 +26,14 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 ## 2 Fill the gaps
 
 1. A government minister **was found** _(find)_ guilty of fraud yesterday.
-2. It was a lovely surprise to find that all the washing-up **was done** __(do) while I was asleep.
+2. It was a lovely surprise to find that all the washing-up **was done** _(do)_ while I was asleep.
+3. These souvenirs **were made** _(make)_ by children from the local school in their last summer holidays.
+4. Wait for me! I don't want **being left** _(leave)_ on my own!
+5. It **is said** _(say)_ that the Prime Minister's husband plays the piano quite well.
+6. The votes **are been counted** _(count)_ right now and we should know the result before midnight.
+7. As he **was sacked** _(sack)_ from the previous job, he found it hard to get together.
+8. In the past, it **was thought** _(think)_ that the population of the world would always increase but now it **is agreed ** _([agree](https://www.wordreference.com/es/translation.asp?tranword=agree))_ that this may not be sure.
+9. The judges still have to decide which design **will be awarded** _(award)_ the top prize.
+10. This parcel appears **to be opened ** _(open)_ before it **was delivered ** _(deliver).
 
 
