@@ -25,4 +25,7 @@ Four Burglars have escaped from custody only hours after (1) **_being_** sentenc
 
 ## 2 Fill the gaps
 
+1. A government minister **was found** _(find)_ guilty of fraud yesterday.
+2. It was a lovely surprise to find that all the washing-up **was done** __(do) while I was asleep.
+
 
